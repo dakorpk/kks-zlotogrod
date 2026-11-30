@@ -49,7 +49,12 @@ Testy terminarza zamrażają czas przeglądarki (`page.clock`), np. środa 2 gru
 | `js/schedule.js` | Terminarz na stronie: lista, filtr, karta najbliższego meczu, pobieranie `.ics` |
 | `js/tickets.js` | Konfigurator biletu i karta biletu |
 | `js/guilloche.js` | Rozety gilosza rysowane w przeglądarce |
+| `fonts/` | Podzbiory krojów (woff2) i licencje OFL |
 | `js/main.js` | Start: menu, przyklejony przycisk, stroje, filtr kadry, połączenie terminarza z biletami |
 | `tests/` | Testy Playwright (smoke, terminarz, sekcje, bilety, dostępność, zrzuty) |
 
-Autor: Oskar Piwowar. Kroje Bodoni Moda i Instrument Sans: Google Fonts, licencja SIL OFL.
+## Kroje pisma
+
+Fonty są na własnym serwerze (`fonts/`), strona nie łączy się z Google Fonts. To fonty zmienne (Bodoni Moda prosta i kursywa, grubości 400–700; Instrument Sans 400–600), przycięte do potrzebnych znaków: ASCII, Latin-1, polskie litery, kilka znaków z imion zawodników (š, ı) oraz typograficzne cudzysłowy, myślniki i minus. Razem około 140 KB. Podzbiory pobrano z Google Fonts parametrem `text`, a zestaw znaków jest ten sam co `unicode-range` w `css/style.css`. Test `fonts.spec.js` sprawdza, że obejmuje on każdy znak strony, także terminarz i bilet. Licencje SIL OFL 1.1 leżą obok plików.
+
+Autor: Oskar Piwowar.
