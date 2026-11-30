@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KKS Złotogród 1903 — oficjalna strona klubu (projekt pokazowy)</title>
+  <meta name="description" content="Pokazowa strona fikcyjnego klubu piłkarskiego KKS Złotogród 1903: terminarz, stroje, pierwsza drużyna, historia i bilety na Stadion Złote Wzgórze. Projekt portfolio.">
+  <meta name="theme-color" content="#0d1838">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..700&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <!-- Wspólne symbole: mały herb (logo, karta meczu, bilet, stopka) -->
+  <svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="hatch-azure" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 2H4" stroke="#0d1838" stroke-width="1.1"/></pattern>
+      <pattern id="dots-or" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r=".75" fill="#9a7426"/></pattern>
+      <symbol id="crest-mark" viewBox="0 0 40 40">
+        <path d="M11 13.5 9.6 6.5l4.1 3.3 2.6-5 3.7 4.3 3.7-4.3 2.6 5 4.1-3.3-1.4 7Z" fill="#c8a24c"/>
+        <path d="M8 15.5h24v9.2c0 6.6-5 10.6-12 13.3-7-2.7-12-6.7-12-13.3Z" fill="#0d1838" stroke="#c8a24c" stroke-width="1.2"/>
+        <text x="20" y="29.6" text-anchor="middle" fill="#fff" font-family="Bodoni Moda, Didot, serif" font-size="11.5" font-weight="600">KZ</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+  <div class="demo-bar" data-demo-bar>Projekt pokazowy. Klub fikcyjny, dane przykładowe.</div>
+
+  <header class="site-nav">
+    <a class="logo" href="#start" aria-label="KKS Złotogród, początek strony">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#crest-mark"/></svg>
+      <span class="logo__text">KKS Złotogród</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle>
+      <span class="nav-toggle__bars" aria-hidden="true"></span><span class="sr-only">Menu</span>
+    </button>
+    <nav id="menu" class="nav-menu" aria-label="Główna">
+      <a href="#mecze">Mecze</a>
+      <a href="#stroje">Stroje</a>
+      <a href="#druzyna">Drużyna</a>
+      <a href="#klub">Klub</a>
+      <a href="#bilety">Bilety</a>
+      <a class="nav-menu__cta" href="#bilety">Kup bilet</a>
+    </nav>
+  </header>
+
+  <main id="tresc">
+    <!-- Start: herb rysuje się złotą linią jak grawerunek, potem jeden błysk -->
+    <section id="start" class="hero" aria-labelledby="hero-title">
+      <div class="hero__crest">
+        <svg class="hero__rosette" viewBox="0 0 800 800" data-guilloche data-r="300" data-amp="34" data-petals="18" data-lines="28" aria-hidden="true" focusable="false"></svg>
+        <svg class="crest" data-crest viewBox="0 0 240 300" role="img" aria-labelledby="crest-title">
+          <title id="crest-title">Herb KKS Złotogród: korona nad tarczą z monogramem KZ i rokiem 1903</title>
+          <defs>
+            <clipPath id="crest-shield-clip"><path d="M40 120H200V200C200 248 164 274 120 292 76 274 40 248 40 200Z"/></clipPath>
+            <linearGradient id="crest-sheen-grad" x1="0" x2="1" y1="0" y2="0">
+              <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+              <stop offset=".5" stop-color="#fff" stop-opacity=".75"/>
+              <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <!-- wypełnienia (pojawiają się po narysowaniu linii) -->
+          <g class="crest__fill">
+            <path d="M58 98 50 54l17.5 22L85 44l17.5 32L120 30l17.5 46L155 44l17.5 32L190 54l-8 44Z" fill="#c8a24c"/>
+            <rect x="58" y="98" width="124" height="14" fill="#c8a24c"/>
+            <path d="M50 130H190V160H50Z" fill="url(#dots-or)"/>
+            <path d="M50 160H190V200C190 241 159 263 120 280 81 263 50 241 50 200Z" fill="url(#hatch-azure)"/>
+            <text class="crest__year" x="120" y="151.5" text-anchor="middle">1903</text>
+            <text class="crest__monogram" x="120" y="242" text-anchor="middle">KZ</text>
+          </g>
+          <!-- linie grawerunku -->
+          <g class="crest__lines" fill="none" stroke="#9a7426" stroke-linejoin="round">
+            <path class="crest__line" style="--d:0s" pathLength="1" stroke-width="2" d="M40 120H200V200C200 248 164 274 120 292 76 274 40 248 40 200Z"/>
+            <path class="crest__line" style="--d:.25s" pathLength="1" stroke-width="1" d="M50 130H190V200C190 241 159 263 120 280 81 263 50 241 50 200Z"/>
+            <path class="crest__line" style="--d:.5s" pathLength="1" stroke-width="1" d="M50 160H190"/>
+            <path class="crest__line" style="--d:.35s" pathLength="1" stroke-width="1.6" d="M58 98 50 54l17.5 22L85 44l17.5 32L120 30l17.5 46L155 44l17.5 32L190 54l-8 44Z"/>
+            <path class="crest__line" style="--d:.6s" pathLength="1" stroke-width="1.6" d="M58 98H182V112H58Z"/>
+          </g>
+          <g class="crest__fill crest__pearls" fill="#fff" stroke="#9a7426" stroke-width="1.2">
+            <circle cx="50" cy="50" r="4.5"/><circle cx="85" cy="40" r="4.5"/><circle cx="120" cy="25" r="5"/><circle cx="155" cy="40" r="4.5"/><circle cx="190" cy="50" r="4.5"/>
+            <path d="M90 105l4-4 4 4-4 4Z"/><path d="M116 105l4-4 4 4-4 4Z"/><path d="M142 105l4-4 4 4-4 4Z"/>
+          </g>
+          <g clip-path="url(#crest-shield-clip)" aria-hidden="true">
+            <rect class="crest__sheen" x="-80" y="110" width="80" height="190" fill="url(#crest-sheen-grad)"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero__text">
+        <p class="hero__club">Królewski Klub Sportowy Złotogród</p>
+        <h1 id="hero-title" class="hero__title">Biel zobowiązuje.</h1>
+        <p class="hero__lead">Klub założony w&nbsp;1903 roku przez pracowników miejskiej mennicy. Gramy w&nbsp;bieli, na Złotym Wzgórzu, dla całego miasta.</p>
+      </div>
+
+      <aside class="next-match" data-next-match hidden aria-labelledby="next-match-title">
+        <div class="next-match__head">
+          <h2 id="next-match-title" class="next-match__title">Najbliższy mecz</h2>
+          <p class="next-match__comp" data-next-comp></p>
+        </div>
+        <p class="next-match__teams teams" data-next-teams></p>
+        <p class="next-match__when" data-next-when></p>
+        <p class="next-match__countdown"><span class="next-match__label">Do pierwszego gwizdka</span> <span class="countdown" data-countdown></span></p>
+        <div class="next-match__actions">
+          <a class="btn btn--gold" href="#bilety" data-buy-next>Kup bilet</a>
+          <a class="btn btn--line" href="#mecze">Cały terminarz</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Mecze -->
+    <section id="mecze" class="section section--navy" aria-labelledby="mecze-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="mecze-title" class="section-title">Terminarz</h2>
+          <p class="section-lead">Najbliższe mecze pierwszej drużyny. Godziny podajemy w&nbsp;czasie Twojego urządzenia, a&nbsp;każdy mecz zapiszesz w&nbsp;swoim kalendarzu.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Pokaż mecze" data-fixture-filters hidden>
+          <button type="button" class="chip" data-filter="all" aria-pressed="true">Wszystkie</button>
+          <button type="button" class="chip" data-filter="home" aria-pressed="false">U siebie</button>
+          <button type="button" class="chip" data-filter="away" aria-pressed="false">Na wyjeździe</button>
+        </div>
+        <ol class="fixtures" data-fixtures aria-label="Najbliższe mecze"></ol>
+        <p class="noscript" data-no-js>Terminarz wymaga włączonego JavaScriptu, bo daty liczymy od dzisiejszego dnia.</p>
+        <p class="sample-note">Rywale, daty i godziny są przykładowe.</p>
+      </div>
+    </section>
+
+    <!-- Stroje -->
+    <section id="stroje" class="section section--porcelain" aria-labelledby="stroje-title">
+      <div class="wrap kits">
+        <div class="kits__text">
+          <h2 id="stroje-title" class="section-title">Stroje sezonu 2026/27</h2>
+          <fieldset class="segmented">
+            <legend class="sr-only">Wybierz strój</legend>
+            <input type="radio" id="kit-home" name="kit" value="home" checked><label for="kit-home">Domowy</label>
+            <input type="radio" id="kit-away" name="kit" value="away"><label for="kit-away">Wyjazdowy</label>
+            <input type="radio" id="kit-third" name="kit" value="third"><label for="kit-third">Trzeci</label>
+          </fieldset>
+          <div class="kits__caption" data-kit-caption aria-live="polite">
+            <div data-kit-text="home">
+              <h3>Strój domowy</h3>
+              <p>Biel z&nbsp;prążkiem w&nbsp;odcieniu kości słoniowej, złoty kołnierz polo i&nbsp;złote mankiety. Ten krój nosimy od 1911 roku, zmieniają się tylko detale.</p>
+            </div>
+            <div data-kit-text="away" hidden>
+              <h3>Strój wyjazdowy</h3>
+              <p>Granat ze złotym kołnierzem. Na piersi tłoczona rozeta, taka sama jak na stemplach mennicy, od której wszystko się zaczęło.</p>
+            </div>
+            <div data-kit-text="third" hidden>
+              <h3>Strój trzeci</h3>
+              <p>Burgund i&nbsp;złoto. Zakładamy go wtedy, gdy gospodarz gra w&nbsp;bieli albo w&nbsp;granacie, najczęściej w&nbsp;pucharze.</p>
+            </div>
+          </div>
+        </div>
+        <figure class="kits__figure" data-kit-figure data-kit="home">
+          <svg class="kits__rosette" viewBox="0 0 600 600" data-guilloche data-r="230" data-amp="24" data-petals="14" data-lines="20" aria-hidden="true" focusable="false"></svg>
+          <svg class="kit" viewBox="0 0 320 340" role="img" aria-label="Koszulka wybranego stroju">
+            <defs>
+              <clipPath id="kit-clip"><path d="M112 28Q160 50 208 28L258 48 304 118 262 146 246 126 248 318Q160 332 72 318L74 126 58 146 16 118 62 48Z"/></clipPath>
+              <pattern id="kit-pin" width="9" height="10" patternUnits="userSpaceOnUse"><path d="M4.5 0V10" stroke="#ebe5d3" stroke-width=".7"/></pattern>
+              <pattern id="kit-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 3H6" stroke="#ffffff" stroke-opacity=".07" stroke-width="2"/></pattern>
+              <linearGradient id="kit-shade" x1="0" x2="1">
+                <stop offset="0" stop-color="#000" stop-opacity=".16"/>
+                <stop offset=".22" stop-color="#000" stop-opacity="0"/>
+                <stop offset=".78" stop-color="#000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000" stop-opacity=".16"/>
+              </linearGradient>
+            </defs>
+            <path class="kit__body" d="M112 28Q160 50 208 28L258 48 304 118 262 146 246 126 248 318Q160 332 72 318L74 126 58 146 16 118 62 48Z"/>
+            <g clip-path="url(#kit-clip)">
+              <rect class="kit__pattern kit__pattern--home" x="0" y="0" width="320" height="340" fill="url(#kit-pin)"/>
+              <path class="kit__pattern kit__pattern--away" data-kit-rosette d=""/>
+              <rect class="kit__pattern kit__pattern--third" x="0" y="0" width="320" height="340" fill="url(#kit-hatch)"/>
+              <path class="kit__sleeve" d="M62 48 16 118 58 146 74 126 84 70Q76 56 62 48Z"/>
+              <path class="kit__sleeve" d="M258 48 304 118 262 146 246 126 236 70Q244 56 258 48Z"/>
+              <path class="kit__trim" d="M16 118 58 146 63 139 21 111Z"/>
+              <path class="kit__trim" d="M304 118 262 146 257 139 299 111Z"/>
+              <rect x="0" y="0" width="320" height="340" fill="url(#kit-shade)"/>
+            </g>
+            <path class="kit__collar" d="M112 28Q160 50 208 28L201 20Q160 41 119 20Z"/>
+            <path class="kit__placket" d="M153 41H167L165 86H155Z"/>
+            <circle class="kit__button" cx="160" cy="56" r="2.4"/><circle class="kit__button" cx="160" cy="72" r="2.4"/>
+            <use href="#crest-mark" x="186" y="78" width="34" height="34"/>
+            <path class="kit__outline" fill="none" d="M112 28Q160 50 208 28L258 48 304 118 262 146 246 126 248 318Q160 332 72 318L74 126 58 146 16 118 62 48Z"/>
+          </svg>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Pierwsza drużyna -->
+    <section id="druzyna" class="section" aria-labelledby="druzyna-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="druzyna-title" class="section-title">Pierwsza drużyna</h2>
+          <p class="section-lead">Kadra na sezon 2026/27. Wychowankowie naszej akademii są oznaczeni, bo przy równych umiejętnościach to oni wychodzą w&nbsp;składzie.</p>
+        </header>
+        <div class="filters" role="group" aria-label="Pokaż pozycję" data-squad-filters hidden>
+          <button type="button" class="chip chip--light" data-position-filter="all" aria-pressed="true">Wszyscy</button>
+          <button type="button" class="chip chip--light" data-position-filter="gk" aria-pressed="false">Bramkarze</button>
+          <button type="button" class="chip chip--light" data-position-filter="def" aria-pressed="false">Obrońcy</button>
+          <button type="button" class="chip chip--light" data-position-filter="mid" aria-pressed="false">Pomocnicy</button>
+          <button type="button" class="chip chip--light" data-position-filter="fwd" aria-pressed="false">Napastnicy</button>
+        </div>
+
+        <div class="squad">
+          <section class="squad__group" data-squad-group="gk" aria-labelledby="sq-gk">
+            <h3 id="sq-gk" class="squad__title">Bramkarze</h3>
+            <ul class="squad__list">
+              <li class="player" data-position="gk"><span class="player__number"><span class="sr-only">Numer </span>1</span><p class="player__name"><span class="player__first">Tomasz</span> <span class="player__last">Wierzbicki</span></p><p class="player__role">Bramkarz</p></li>
+              <li class="player" data-position="gk"><span class="player__number"><span class="sr-only">Numer </span>13</span><p class="player__name"><span class="player__first">Matías</span> <span class="player__last">Ferrer</span></p><p class="player__role">Bramkarz</p></li>
+              <li class="player" data-position="gk"><span class="player__number"><span class="sr-only">Numer </span>25</span><p class="player__name"><span class="player__first">Kacper</span> <span class="player__last">Lis</span></p><p class="player__role">Bramkarz</p><p class="player__tags"><span class="tag">Wychowanek</span></p></li>
+            </ul>
+          </section>
+
+          <section class="squad__group" data-squad-group="def" aria-labelledby="sq-def">
+            <h3 id="sq-def" class="squad__title">Obrońcy</h3>
+            <ul class="squad__list">
+              <li class="player" data-position="def"><span class="player__number"><span class="sr-only">Numer </span>2</span><p class="player__name"><span class="player__first">Adrián</span> <span class="player__last">Lozano</span></p><p class="player__role">Prawy obrońca</p></li>
+              <li class="player" data-position="def"><span class="player__number"><span class="sr-only">Numer </span>3</span><p class="player__name"><span class="player__first">Bartosz</span> <span class="player__last">Hejmo</span></p><p class="player__role">Lewy obrońca</p></li>
+              <li class="player" data-position="def"><span class="player__number"><span class="sr-only">Numer </span>4</span><p class="player__name"><span class="player__first">Julian</span> <span class="player__last">Sauer</span></p><p class="player__role">Środkowy obrońca</p></li>
+              <li class="player" data-position="def" data-captain><span class="player__number"><span class="sr-only">Numer </span>5</span><p class="player__name"><span class="player__first">Mikołaj</span> <span class="player__last">Grodzki</span></p><p class="player__role">Środkowy obrońca</p><p class="player__tags"><span class="tag tag--captain">Kapitan</span> <span class="tag">Wychowanek</span></p></li>
+              <li class="player" data-position="def"><span class="player__number"><span class="sr-only">Numer </span>15</span><p class="player__name"><span class="player__first">Dawid</span> <span class="player__last">Rembisz</span></p><p class="player__role">Środkowy obrońca</p></li>
+              <li class="player" data-position="def"><span class="player__number"><span class="sr-only">Numer </span>22</span><p class="player__name"><span class="player__first">Noah</span> <span class="player__last">Lindqvist</span></p><p class="player__role">Prawy obrońca</p></li>
+              <li class="player" data-position="def"><span class="player__number"><span class="sr-only">Numer </span>23</span><p class="player__name"><span class="player__first">Filip</span> <span class="player__last">Żak</span></p><p class="player__role">Lewy obrońca</p><p class="player__tags"><span class="tag">Wychowanek</span></p></li>
+            </ul>
+          </section>
+
+          <section class="squad__group" data-squad-group="mid" aria-labelledby="sq-mid">
+            <h3 id="sq-mid" class="squad__title">Pomocnicy</h3>
+            <ul class="squad__list">
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>6</span><p class="player__name"><span class="player__first">Ignacy</span> <span class="player__last">Stępień</span></p><p class="player__role">Defensywny pomocnik</p><p class="player__tags"><span class="tag">Wychowanek</span></p></li>
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>8</span><p class="player__name"><span class="player__first">Luka</span> <span class="player__last">Perišin</span></p><p class="player__role">Środkowy pomocnik</p></li>
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>10</span><p class="player__name"><span class="player__first">Rafael</span> <span class="player__last">Montes</span></p><p class="player__role">Ofensywny pomocnik</p></li>
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>14</span><p class="player__name"><span class="player__first">Jan</span> <span class="player__last">Kulesza</span></p><p class="player__role">Środkowy pomocnik</p></li>
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>16</span><p class="player__name"><span class="player__first">Aurélien</span> <span class="player__last">Fabre</span></p><p class="player__role">Defensywny pomocnik</p></li>
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>18</span><p class="player__name"><span class="player__first">Szymon</span> <span class="player__last">Ptak</span></p><p class="player__role">Prawy pomocnik</p></li>
+              <li class="player" data-position="mid"><span class="player__number"><span class="sr-only">Numer </span>20</span><p class="player__name"><span class="player__first">Tymon</span> <span class="player__last">Wrzos</span></p><p class="player__role">Ofensywny pomocnik</p><p class="player__tags"><span class="tag">Wychowanek</span></p></li>
+            </ul>
+          </section>
+
+          <section class="squad__group" data-squad-group="fwd" aria-labelledby="sq-fwd">
+            <h3 id="sq-fwd" class="squad__title">Napastnicy</h3>
+            <ul class="squad__list">
+              <li class="player" data-position="fwd"><span class="player__number"><span class="sr-only">Numer </span>7</span><p class="player__name"><span class="player__first">Kamil</span> <span class="player__last">Orzechowski</span></p><p class="player__role">Skrzydłowy</p></li>
+              <li class="player" data-position="fwd"><span class="player__number"><span class="sr-only">Numer </span>9</span><p class="player__name"><span class="player__first">Elias</span> <span class="player__last">Brandt</span></p><p class="player__role">Środkowy napastnik</p></li>
+              <li class="player" data-position="fwd"><span class="player__number"><span class="sr-only">Numer </span>11</span><p class="player__name"><span class="player__first">Dario</span> <span class="player__last">Santoro</span></p><p class="player__role">Skrzydłowy</p></li>
+              <li class="player" data-position="fwd"><span class="player__number"><span class="sr-only">Numer </span>17</span><p class="player__name"><span class="player__first">Antoni</span> <span class="player__last">Wilk</span></p><p class="player__role">Napastnik</p><p class="player__tags"><span class="tag">Wychowanek</span></p></li>
+              <li class="player" data-position="fwd"><span class="player__number"><span class="sr-only">Numer </span>19</span><p class="player__name"><span class="player__first">Selim</span> <span class="player__last">Aydın</span></p><p class="player__role">Skrzydłowy</p></li>
+            </ul>
+          </section>
+        </div>
+        <p class="coach" data-coach>Trener pierwszej drużyny: <strong>Henryk Zawisza</strong></p>
+        <p class="sample-note sample-note--light">Zawodnicy i&nbsp;sztab są fikcyjni.</p>
+      </div>
+    </section>
+
+    <!-- Klub: historia i zasady -->
+    <section id="klub" class="section section--porcelain" aria-labelledby="klub-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="klub-title" class="section-title">Od mennicy do Złotego Wzgórza</h2>
+          <p class="section-lead">Ponad sto lat historii w&nbsp;kilku datach. Każda z&nbsp;nich wyjaśnia coś, co widać na stadionie do dziś.</p>
+        </header>
+        <ol class="timeline">
+          <li><time datetime="1903">1903</time><div><h3>Mennica wystawia drużynę</h3><p>Pracownicy złotogrodzkiej mennicy zakładają klub i&nbsp;rozgrywają pierwszy mecz na łące za rzeką.</p></div></li>
+          <li><time datetime="1911">1911</time><div><h3>Biel na stałe</h3><p>Na stroje dla całej drużyny wystarczyło tylko białe płótno. Kibice uznali, że to dobry znak, i&nbsp;tak zostało.</p></div></li>
+          <li><time datetime="1927">1927</time><div><h3>Korona w&nbsp;herbie</h3><p>Rada miasta pozwala klubowi nosić koronę z&nbsp;herbu Złotogrodu. Od tej pory jesteśmy Królewskim Klubem Sportowym.</p></div></li>
+          <li><time datetime="1946">1946</time><div><h3>Odbudowa</h3><p>Kibice sami odgruzowują boisko. Pierwszy powojenny mecz drużyna gra w&nbsp;koszulkach uszytych z&nbsp;prześcieradeł.</p></div></li>
+          <li><time datetime="1974">1974</time><div><h3>Złote Wzgórze</h3><p>Otwarcie stadionu na wzgórzu nad miastem. Trybuna Zachodnia dostaje nazwę Honorowej, Północna od pierwszego meczu nazywa się Młynem.</p></div></li>
+          <li><time datetime="1999">1999</time><div><h3>Akademia</h3><p>Rusza akademia Koronnych. Od tego sezonu w&nbsp;kadrze pierwszej drużyny zawsze jest miejsce dla wychowanków.</p></div></li>
+          <li><time datetime="2021">2021</time><div><h3>Nowe trybuny, ten sam kształt</h3><p>Przebudowa stadionu. Trybuny są nowe, ale układ zostaje: cztery osobne trybuny, każda z&nbsp;własnym charakterem.</p></div></li>
+        </ol>
+
+        <h2 class="section-title section-title--sub" id="zasady-title">Zasady, których się trzymamy</h2>
+        <ul class="principles" aria-labelledby="zasady-title">
+          <li class="principle"><h3>Gramy czysto</h3><p>W&nbsp;bieli widać każdą plamę. Nie symulujemy, nie gramy na czas i&nbsp;nie otaczamy sędziego całą drużyną.</p></li>
+          <li class="principle"><h3>Wychowanek ma pierwszeństwo</h3><p>Przy równych umiejętnościach w&nbsp;składzie wychodzi zawodnik z&nbsp;naszej akademii.</p></li>
+          <li class="principle"><h3>Trybuna dla każdego</h3><p>Ceny na Trybunie Rodzinnej są stałe przez cały sezon, także na mecze pucharowe.</p></li>
+          <li class="principle"><h3>Stadion należy do miasta</h3><p>W&nbsp;tygodniu boiska treningowe na Złotym Wzgórzu są otwarte dla szkół i&nbsp;drużyn amatorskich.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Bilety: plan stadionu + konfigurator -->
+    <section id="bilety" class="section section--navy" aria-labelledby="bilety-title">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="bilety-title" class="section-title">Bilety na Złote Wzgórze</h2>
+          <p class="section-lead">Wybierz mecz, trybunę i&nbsp;liczbę miejsc. Trybunę możesz wskazać na planie stadionu albo na liście.</p>
+        </header>
+
+        <div class="box-office">
+          <figure class="stadium">
+            <svg class="stadium__plan" viewBox="0 0 420 320" aria-hidden="true" focusable="false">
+              <rect class="stadium__bowl" x="6" y="6" width="408" height="308" rx="70"/>
+              <g class="stand" data-stand-shape="north"><rect x="84" y="22" width="252" height="48" rx="6"/><text x="210" y="51">Północna (Młyn)</text></g>
+              <g class="stand" data-stand-shape="south"><rect x="84" y="250" width="252" height="48" rx="6"/><text x="210" y="279">Południowa (Rodzinna)</text></g>
+              <g class="stand" data-stand-shape="west"><rect x="22" y="84" width="48" height="152" rx="6"/><text x="46" y="160" transform="rotate(-90 46 160)">Zachodnia (Honorowa)</text></g>
+              <g class="stand" data-stand-shape="east"><rect x="350" y="84" width="48" height="152" rx="6"/><text x="374" y="160" transform="rotate(90 374 160)">Wschodnia</text></g>
+              <g class="stadium__pitch">
+                <rect x="90" y="84" width="240" height="152"/>
+                <path d="M210 84V236M90 124h30v72H90M330 124h-30v72h30M90 144h10v32H90M330 144h-10v32h10"/>
+                <circle cx="210" cy="160" r="22"/>
+                <circle cx="210" cy="160" r="1.6" class="stadium__spot"/>
+              </g>
+            </svg>
+            <figcaption class="stadium__caption">Plan Stadionu Złote Wzgórze. Ceny przykładowe, za jedno miejsce: bilet normalny / ulgowy.</figcaption>
+          </figure>
+
+          <div class="box-office__panel">
+            <form id="ticket-form" class="ticket-form" novalidate>
+              <div class="field">
+                <label class="field__label" for="ticket-match">Mecz</label>
+                <select id="ticket-match" name="match"></select>
+                <p class="noscript noscript--dark" data-no-js>Wybór meczu wymaga włączonego JavaScriptu.</p>
+              </div>
+
+              <fieldset id="stand-group" class="field stand-group" role="radiogroup" aria-describedby="stand-error">
+                <legend class="field__label">Trybuna</legend>
+                <label class="stand-option"><input type="radio" name="stand" value="west" data-name="Zachodnia (Honorowa)" data-gate="A" data-normal="120" data-reduced="90"><span class="stand-option__name">Zachodnia <span class="stand-option__nick">Honorowa</span></span><span class="stand-option__price">120 / 90 zł</span></label>
+                <label class="stand-option"><input type="radio" name="stand" value="east" data-name="Wschodnia" data-gate="C" data-normal="80" data-reduced="60"><span class="stand-option__name">Wschodnia</span><span class="stand-option__price">80 / 60 zł</span></label>
+                <label class="stand-option"><input type="radio" name="stand" value="north" data-name="Północna (Młyn)" data-gate="B" data-normal="45" data-reduced="35"><span class="stand-option__name">Północna <span class="stand-option__nick">Młyn</span></span><span class="stand-option__price">45 / 35 zł</span></label>
+                <label class="stand-option"><input type="radio" name="stand" value="south" data-name="Południowa (Rodzinna)" data-gate="D" data-normal="50" data-reduced="25"><span class="stand-option__name">Południowa <span class="stand-option__nick">Rodzinna</span></span><span class="stand-option__price">50 / 25 zł</span></label>
+                <p id="stand-error" class="field-error" hidden></p>
+              </fieldset>
+
+              <fieldset class="field qty-group">
+                <legend class="field__label">Liczba biletów <span class="field__hint">najwyżej 6 na jedną rezerwację</span></legend>
+                <div class="qty">
+                  <label class="qty__label" for="qty-normal">Normalny <span class="qty__price" data-price="normal"></span></label>
+                  <div class="stepper">
+                    <button type="button" class="stepper__btn" data-dec="normal" aria-label="Usuń bilet normalny"><span aria-hidden="true">−</span></button>
+                    <input id="qty-normal" class="stepper__input" type="number" inputmode="numeric" min="0" max="6" value="1" aria-describedby="qty-error">
+                    <button type="button" class="stepper__btn" data-inc="normal" aria-label="Dodaj bilet normalny"><span aria-hidden="true">+</span></button>
+                  </div>
+                </div>
+                <div class="qty">
+                  <label class="qty__label" for="qty-reduced">Ulgowy <span class="qty__price" data-price="reduced"></span></label>
+                  <div class="stepper">
+                    <button type="button" class="stepper__btn" data-dec="reduced" aria-label="Usuń bilet ulgowy"><span aria-hidden="true">−</span></button>
+                    <input id="qty-reduced" class="stepper__input" type="number" inputmode="numeric" min="0" max="6" value="0">
+                    <button type="button" class="stepper__btn" data-inc="reduced" aria-label="Dodaj bilet ulgowy"><span aria-hidden="true">+</span></button>
+                  </div>
+                </div>
+                <p id="qty-error" class="field-error" hidden></p>
+              </fieldset>
+
+              <div class="ticket-form__foot">
+                <p class="ticket-total">Razem <strong data-total>—</strong></p>
+                <button type="submit" class="btn btn--navy">Zarezerwuj bilety</button>
+              </div>
+              <p class="form-note">Rezerwacja pokazowa: nic nie zostanie wysłane ani pobrane.</p>
+            </form>
+
+            <article id="ticket-card" class="ticket" tabindex="-1" hidden aria-labelledby="ticket-title">
+              <svg class="ticket__rosette" viewBox="0 0 400 400" data-guilloche data-r="150" data-amp="16" data-petals="12" data-lines="18" aria-hidden="true" focusable="false"></svg>
+              <header class="ticket__head">
+                <svg class="ticket__crest" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#crest-mark"/></svg>
+                <div>
+                  <p class="ticket__club">KKS Złotogród, Stadion Złote Wzgórze</p>
+                  <h3 id="ticket-title" class="ticket__title">Bilet pokazowy</h3>
+                </div>
+              </header>
+              <p class="ticket__match" data-ticket-match></p>
+              <p class="ticket__when" data-ticket-when></p>
+              <dl class="ticket__grid">
+                <div><dt>Trybuna</dt><dd data-ticket-stand></dd></div>
+                <div><dt>Brama</dt><dd data-ticket-gate></dd></div>
+                <div><dt>Bilety</dt><dd data-ticket-count></dd></div>
+                <div><dt>Razem</dt><dd data-ticket-total></dd></div>
+              </dl>
+              <p class="ticket__serial"><span class="ticket__serial-label">Numer rezerwacji</span> <span data-ticket-number></span></p>
+              <p class="ticket__note">To rezerwacja pokazowa: nic nie wysłano i&nbsp;nie pobrano opłaty.</p>
+              <button type="button" class="btn btn--line-dark" data-ticket-reset>Nowa rezerwacja</button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontakt" class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__club">
+        <svg class="site-footer__crest" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><use href="#crest-mark"/></svg>
+        <p class="site-footer__name">Królewski Klub Sportowy Złotogród</p>
+        <p class="site-footer__motto">Biel zobowiązuje. Od 1903 roku.</p>
+      </div>
+      <div>
+        <h2 class="site-footer__title">Stadion</h2>
+        <address>Stadion Złote Wzgórze<br>ul. Mennicza 1, Złotogród<br><span class="muted">adres fikcyjny</span></address>
+      </div>
+      <div>
+        <h2 class="site-footer__title">Kasy biletowe</h2>
+        <p>W&nbsp;dni meczowe od trzech godzin przed pierwszym gwizdkiem.<br>Telefon: +48 000 000 000 <span class="muted">(numer fikcyjny)</span></p>
+      </div>
+      <nav aria-label="Stopka">
+        <h2 class="site-footer__title">Na stronie</h2>
+        <ul class="site-footer__links">
+          <li><a href="#mecze">Terminarz</a></li>
+          <li><a href="#druzyna">Pierwsza drużyna</a></li>
+          <li><a href="#klub">Historia i&nbsp;zasady</a></li>
+          <li><a href="#bilety">Bilety</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap site-footer__legal">
+      <p>Projekt pokazowy: klub, zawodnicy, rywale i&nbsp;ceny są fikcyjne. Projekt i&nbsp;wykonanie: Oskar Piwowar.</p>
+      <p>Kroje: Bodoni Moda i&nbsp;Instrument Sans (Google Fonts, licencja SIL OFL). Grafika: własne rysunki SVG.</p>
+    </div>
+  </footer>
+
+  <a class="sticky-cta" href="#bilety">Kup bilet</a>
+</body>
+</html>
