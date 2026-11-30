@@ -1,5 +1,7 @@
 # KKS Złotogród 1903: pokazowa strona klubu piłkarskiego
 
+**Na żywo:** https://dakorpk.github.io/kks-zlotogrod/
+
 Projekt do portfolio. **KKS Złotogród to klub fikcyjny**, z fikcyjnego miasta. Zawodnicy, rywale, terminarz i ceny biletów są przykładowe i oznaczone na stronie. Nie ma tabeli, wyników, rekordów, liczby trofeów ani opinii. Konfigurator biletów niczego nie wysyła, nie zapisuje i nie pobiera opłat.
 
 Kierunek wizualny „papier wartościowy”: klub założyli w 1903 roku pracownicy miejskiej mennicy, więc grafika czerpie z grawerunku i giloszu (rozety jak na banknotach). Królewska biel, granat `#0d1838` i złoto (`#c8a24c` jako ozdoba i na granacie, `#7a5b17` jako tekst na jasnym tle, kontrast AA). Kroje: Bodoni Moda (nagłówki, cyfry) i Instrument Sans (treść).
